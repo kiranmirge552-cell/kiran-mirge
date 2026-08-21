@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kiran | Personal Website</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #111;
+            color: white;
+        }
+
+        /* NAVBAR */
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 10%;
+            background: #000;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #00ffcc;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 17px;
+        }
+
+        nav ul li a:hover {
+            color: #00ffcc;
+        }
+
+        /* HOME */
+
+        .home {
+            height: 90vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .home h1 {
+            font-size: 60px;
+        }
+
+        .home span {
+            color: #00ffcc;
+        }
+
+        .home p {
+            margin-top: 20px;
+            font-size: 20px;
+            color: #ccc;
+        }
+
+        button {
+            margin-top: 30px;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 25px;
+            background: #00ffcc;
+            color: black;
+            font-size: 17px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            transform: scale(1.1);
+        }
+
+        /* ABOUT */
+
+        section {
+            padding: 80px 10%;
+            text-align: center;
+        }
+
+        section h2 {
+            font-size: 40px;
+            color: #00ffcc;
+            margin-bottom: 20px;
+        }
+
+        section p {
+            font-size: 18px;
+            line-height: 1.8;
+            color: #ccc;
+        }
+
+        /* SKILLS */
+
+        .skills {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .skill {
+            background: #222;
+            padding: 20px 40px;
+            border-radius: 10px;
+            font-size: 18px;
+        }
+
+        .skill:hover {
+            background: #00ffcc;
+            color: black;
+        }
+
+        /* CONTACT */
+
+        footer {
+            background: black;
+            text-align: center;
+            padding: 20px;
+            color: #aaa;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav>
+
+        <div class="logo">KIRAN</div>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+    </nav>
+
+
+    <!-- HOME -->
+
+    <div class="home" id="home">
+
+        <div>
+
+            <h1>Hello, I'm <span>Kiran</span> 👋</h1>
+
+            <p>
+                Welcome to my personal website.
+                I am learning Python, Programming and Technology.
+            </p>
+
+            <button onclick="showMessage()">
+                Welcome
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- ABOUT -->
+
+    <section id="about">
+
+        <h2>About Me</h2>
+
+        <p>
+            My name is Kiran. I am passionate about
+            technology, programming and learning new skills.
+            This is my personal portfolio website.
+        </p>
+
+    </section>
+
+
+    <!-- SKILLS -->
+
+    <section id="skills">
+
+        <h2>My Skills</h2>
+
+        <div class="skills">
+
+            <div class="skill">HTML</div>
+
+            <div class="skill">CSS</div>
+
+            <div class="skill">Python</div>
+
+            <div class="skill">Programming</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+
+    <section id="contact">
+
+        <h2>Contact Me</h2>
+
+        <p>
+            You can connect with me for technology,
+            programming and new projects.
+        </p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        © 2026 Kiran | My Personal Website
+
+    </footer>
+
+
+    <script>
+
+        function showMessage() {
+
+            alert("Welcome to Kiran's Website! 🚀");
+
+        }
+
+    </script>
+
+</body>
+</html>
